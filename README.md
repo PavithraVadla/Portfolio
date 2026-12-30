@@ -134,9 +134,6 @@ desktop.
 
 </table>
 
-<div align="center">
-<sub>📝 Replace titles, descriptions, and links above with your actual repositories for best impact.</sub>
-</div>
 
 <br/>
 
